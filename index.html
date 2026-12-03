@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Prem Kumar — Web Application Developer portfolio">
+  <title>Prem Kumar | Web Developer</title>
+  <style>
+    :root{--bg:#0b1020;--panel:#121a2e;--text:#eef2ff;--muted:#aab4cc;--accent:#8b9cff;--line:rgba(255,255,255,.12)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}
+    body{margin:0;background:radial-gradient(circle at 85% 5%,#202d58 0,transparent 28%),var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1080px,90%);margin:auto}
+    header{padding:22px 0;border-bottom:1px solid var(--line)}
+    nav{display:flex;align-items:center;justify-content:space-between;gap:18px}.logo{font-weight:800;letter-spacing:.4px;font-size:1.15rem}
+    nav .links{display:flex;gap:22px;color:var(--muted);font-size:.94rem}
+    nav a:hover,.button:hover{color:#fff}
+    .hero{padding:100px 0 82px;max-width:800px}.eyebrow{color:var(--accent);font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:.78rem}
+    h1{font-size:clamp(2.7rem,7vw,5.2rem);line-height:1.05;letter-spacing:-2px;margin:18px 0}
+    h1 span{color:var(--accent)}.lead{color:var(--muted);font-size:1.15rem;max-width:650px}
+    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+    .button{display:inline-block;padding:11px 18px;border-radius:10px;border:1px solid var(--line);font-weight:650}
+    .primary{background:var(--accent);color:#0b1020;border-color:var(--accent)}
+    section{padding:55px 0}.section-title{font-size:1.8rem;margin:0 0 20px;letter-spacing:-.5px}
+    .muted{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+    .card{background:linear-gradient(145deg,rgba(255,255,255,.055),rgba(255,255,255,.025));border:1px solid var(--line);border-radius:16px;padding:23px}
+    .card h3{margin:0 0 8px}.tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:15px}
+    .tag{font-size:.82rem;color:#dce2ff;border:1px solid var(--line);border-radius:99px;padding:4px 10px}
+    .skills{display:flex;flex-wrap:wrap;gap:10px}.skills span{background:var(--panel);border:1px solid var(--line);padding:9px 14px;border-radius:10px}
+    .contact{display:flex;flex-wrap:wrap;gap:14px;margin-top:18px}.contact a{color:var(--accent)}
+    footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:.9rem}
+    @media(max-width:650px){nav{align-items:flex-start;flex-direction:column}.links{flex-wrap:wrap;gap:14px!important}.hero{padding:72px 0 55px}.grid{grid-template-columns:1fr}section{padding:40px 0}}
+  </style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+  <a class="logo" href="#">Prem Kumar<span style="color:var(--accent)">.</span></a>
+  <div class="links"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div>
+</nav></div></header>
+<main class="wrap">
+  <section class="hero">
+    <div class="eyebrow">Web Application Development</div>
+    <h1>Hi, I'm Prem.<br><span>I build for the web.</span></h1>
+    <p class="lead">I'm a web development learner focused on building practical, user-friendly web applications and strengthening my skills through hands-on projects.</p>
+    <div class="actions">
+      <a class="button primary" href="#projects">Explore my work</a>
+      <a class="button" href="https://github.com/prem-kumar45" target="_blank" rel="noopener">View GitHub ↗</a>
+    </div>
+  </section>
+  <section id="about">
+    <h2 class="section-title">About me</h2>
+    <div class="card"><p class="muted" style="margin:0">I'm Prem Kumar, interested in web application development. I enjoy learning how websites work, solving development problems, and turning ideas into working projects. I'm currently growing my skills through practice and project building.</p></div>
+  </section>
+  <section id="skills">
+    <h2 class="section-title">Skills & tools</h2>
+    <div class="skills"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Node.js</span><span>Express.js</span><span>EJS</span><span>MongoDB</span><span>Git</span><span>GitHub</span></div>
+  </section>
+  <section id="projects">
+    <h2 class="section-title">Featured project</h2>
+    <div class="grid">
+      <article class="card">
+        <h3>Wonderlust — Listing Website</h3>
+        <p class="muted">A full-stack accommodation listing application. The project includes listing pages and a review workflow, built while practising backend and web application development.</p>
+        <div class="tags"><span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">EJS</span><span class="tag">MongoDB</span></div>
+        <p style="margin:18px 0 0"><a href="https://github.com/prem-kumar45/wonderlust-listing-website-" target="_blank" rel="noopener" style="color:var(--accent)">View source on GitHub ↗</a></p>
+      </article>
+      <article class="card">
+        <h3>More projects coming soon</h3>
+        <p class="muted">I'm continuing to build and improve projects. Visit my GitHub profile to see my latest code and progress.</p>
+        <p style="margin:18px 0 0"><a href="https://github.com/prem-kumar45" target="_blank" rel="noopener" style="color:var(--accent)">Visit GitHub ↗</a></p>
+      </article>
+    </div>
+  </section>
+  <section id="contact">
+    <h2 class="section-title">Let's connect</h2>
+    <div class="card">
+      <p class="muted">Have an opportunity, project idea, or feedback? Feel free to connect with me.</p>
+      <div class="contact"><a href="https://github.com/prem-kumar45" target="_blank" rel="noopener">GitHub ↗</a></div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap">© <span id="year"></span> Prem Kumar. Built with HTML & CSS.</div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
